@@ -1,0 +1,4 @@
+CREATE TABLE curso (
+    idCurso INT AUTO_INCREMENT PRIMARY KEY,
+    materia VARCHAR(100) NOT NULL
+);
